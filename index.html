@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENGLAND MAFIA | VIP</title>
+    
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1418780249451097');
+    fbq('track', 'PageView');
+    </script>
+
+    <style>
+        :root {
+            --primary-purple: #a020f0;
+            --light-purple: #d8b4fe;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            background-color: #050505;
+            background-image: radial-gradient(circle at 50% 50%, #1a0b2e 0%, #050505 100%);
+            color: #fff;
+            font-family: 'Inter', -apple-system, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 40px;
+            padding: 40px 30px;
+            width: 340px;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+        }
+
+        .brand-name {
+            font-size: 22px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            background: linear-gradient(to right, #fff, var(--light-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+
+        /* Profile Section with Glowing Ring */
+        .profile-wrapper {
+            position: relative;
+            width: 140px;
+            height: 140px;
+            margin: 0 auto 25px;
+        }
+
+        .profile-glow {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            border-radius: 50%;
+            background: var(--primary-purple);
+            filter: blur(15px);
+            opacity: 0.4;
+            animation: pulse 2s infinite ease-in-out;
+        }
+
+        .profile-img {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 2px solid var(--primary-purple);
+            object-fit: cover;
+            z-index: 2;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.4; }
+            50% { transform: scale(1.1); opacity: 0.6; }
+        }
+
+        .live-status {
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 50px;
+            padding: 6px 16px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 35px;
+            font-size: 13px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .red-dot {
+            width: 10px;
+            height: 10px;
+            background: #ff0000;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #ff0000;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+
+        /* Shining Purple Button */
+        .cta-btn {
+            display: block;
+            background: linear-gradient(45deg, #6a11cb, #2575fc, #a020f0);
+            background-size: 200% auto;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 18px;
+            padding: 18px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            box-shadow: 0 10px 20px rgba(160, 32, 240, 0.3);
+            transition: 0.4s;
+            animation: shine 3s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(160, 32, 240, 0.5);
+        }
+
+        .footer {
+            color: rgba(255,255,255,0.3);
+            text-decoration: none;
+            font-size: 11px;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        .footer span { color: var(--light-purple); }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="brand-name">ENGLAND MAFIA</div>
+
+        <div class="profile-wrapper">
+            <div class="profile-glow"></div>
+            <img src="https://i.ibb.co/ds9zSjnn/image.png" alt="Mafia" class="profile-img">
+        </div>
+
+        <div class="live-status">
+            <div class="red-dot"></div>
+            <span>LIVE • <strong style="color:#fff">237</strong> MEMBERS IN VC</span>
+        </div>
+
+        <a href="https://t.me/+bmXBdGNg-PszMTk1" class="cta-btn" onclick="fbq('track', 'Lead');">
+            JOIN OFFICIAL CHANNEL
+        </a>
+
+        <a href="#" class="footer">
+            POWERED BY <span>AJS ADS</span>
+        </a>
+    </div>
+
+</body>
+</html>
